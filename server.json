@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YoraitoAI/yoraito-suite",
+  "title": "Yoraito Suite",
+  "description": "Local finance tools: model diff, sync, reporting, tax, recon, cap table and expenses.",
+  "repository": {
+    "url": "https://github.com/YoraitoAI/yoraito-suite",
+    "source": "github"
+  },
+  "version": "0.4.2",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/YoraitoAI/yoraito-suite/releases/download/suite-v0.4.2/yoraito-0.4.2-macos.mcpb",
+      "version": "0.4.2",
+      "fileSha256": "d5eb96f401a093b1995b0c496377bbebc8e1f314e19400297029849acdb3d4a1",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/YoraitoAI/yoraito-suite/releases/download/suite-v0.4.2/yoraito-0.4.2-windows.mcpb",
+      "version": "0.4.2",
+      "fileSha256": "03a90b8d50bb82277c568931dd847631adc30db5a33f5fae75cbea3c11fd1947",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
