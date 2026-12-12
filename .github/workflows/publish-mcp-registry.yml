@@ -1,13 +1,12 @@
 name: Publish to MCP Registry
 
-# Publishes server.json to the official MCP Registry with GitHub OIDC.
+# Publishes server.json to the official MCP Registry with GitHub OIDC. Update server.json
+# (version, asset URLs and SHA-256) before running this after a suite release.
 # The org namespace io.github.YoraitoAI/* is granted by the OIDC token, so no
 # long-lived registry token is stored here.
 
 on:
   workflow_dispatch:
-  release:
-    types: [published]
 
 permissions:
   id-token: write
